@@ -1,190 +1,100 @@
-\documentclass{resume} % Use the custom resume.cls style
-
-\usepackage[left=0.4in,top=0.4in,right=0.4in,bottom=0.4in]{geometry} % Document margins
-\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
-\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
-\name{Amit Kumar Jha} % Your name
-% You can merge both of these into a single line, if you do not have a website. 
-\address{\href{mailto:amitkumarjha71@gmail.com}{amitkumarjha71@gmail.com} \\ \href{https://www.linkedin.com/in/amitkumarjha1996/}{linkedin.com/in/amitkumarjha1996/} \\ +91-9740473139, +91-9986041196}  %
-
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.58in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt}
+\definecolor{accent}{HTML}{174A7E}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\newcommand{\role}[3]{\textbf{#1}\hfill\textit{#2}\\\textit{#3}\vspace{1pt}}
 \begin{document}
+\begin{center}
+{\LARGE\bfseries Amit Kumar Jha}\\[3pt]
+{\normalsize Azure DevOps | Cloud Infrastructure | Middleware Engineering}\\[4pt]
+Bengaluru, India \;|\; \href{mailto:amitkumarjha71@gmail.com}{amitkumarjha71@gmail.com} \;|\; +91-9740473139\\
+\href{https://www.linkedin.com/in/amitkumarjha-devops/}{LinkedIn} \;|\;
+\href{https://github.com/amitkrjha1996}{GitHub}
+\end{center}
 
-%----------------------------------------------------------------------------------------
-% OBJECTIVE SECTION
-%----------------------------------------------------------------------------------------
+\section*{Professional Summary}
+Senior Software Engineer with experience in cloud and infrastructure operations, middleware administration, Linux/Unix, automation and DevOps. Experienced with Azure infrastructure, Terraform, Azure Key Vault, service principal (SPN) secret lifecycle activities, SSL certificate management and monitoring. Middleware background includes Oracle WebLogic, IBM WebSphere, IBM MQ, JBoss and Apache Tomcat. Contributes to container image and CI/CD initiatives using Docker, Azure DevOps and Azure Container Registry.
 
-\begin{rSection}{Objective}
-To work in an organization with a professional work-driven environment where I can utilize my potential and enhance my knowledge and skills to contribute to society in the IT Sector \& its management field along with the achievement of an organizational goal, willing to establish myself as a versatile Engineer.
+\section*{Core Technical Skills}
+\textbf{Cloud \& Infrastructure:} Microsoft Azure, Azure VMs, VNets, Storage, Azure Key Vault, Azure Backup, AWS, GCP, Terraform, ARM templates\\
+\textbf{DevOps \& Containers:} Azure DevOps, Jenkins, Ansible, Docker, Kubernetes, Azure Container Registry, CI/CD pipelines, Git\\
+\textbf{Middleware \& Web:} Oracle WebLogic 12c/14c, IBM WebSphere 8.5.5, IBM MQ, JBoss, Apache, Nginx, IIS, Apache Tomcat, LDAP, JMS\\
+\textbf{Automation:} PowerShell, Azure CLI, Bash, Shell, Python, WLST\\
+\textbf{Systems \& Monitoring:} Linux (CentOS, RHEL, Ubuntu), Unix, Windows Server, Zabbix, Prometheus, Grafana, Nagios, Uptrends\\
+\textbf{Operations \& Tools:} SSL/TLS certificates, OpenSSL, Cloudflare, ServiceNow, Jira, Confluence, WinSCP, PuTTY
 
-As an ambitious professional seeking full-time opportunities in Linux/UNIX Admin, Middleware Admin, WebLogic Admin \& DevOps, I am eager to expand my expertise, learn new skills, and contribute effectively to any team. With a strong work ethic and a dedication to continuous learning, I am open to exploring various roles and industries that align with my skills and interests. I am committed to delivering outstanding results and making a meaningful impact wherever I go.
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% EDUCATION SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Education}
-
-{\bf Dr. M.G.R. Educational and Research Institute}, Chennai, Tamil Nadu, India \hfill {Sep 2019}
-\\ Bachelor of Technology (B.Tech.) in Computer Science and Engineering (CSE) \hfill \textit{CGPA: 7.78}
-
-{\bf Dr. J.N Mishra College}, BSEB Board \hfill {May 2015}
-\\ Graduated, Division 1st \hfill \textit{Marks: 61\%}
-
-{\bf RSM Public School}, CBSE Board \hfill {May 2012}
-\\ Graduated \hfill \textit{CGPA: 7.2}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% PROFESSIONAL CERTIFICATIONS SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Professional Certifications}
+\section*{Professional Experience}
+\role{Accion Labs}{Oct 2024 -- Present}{Senior Software Engineer | Bengaluru, India}
 \begin{itemize}
-    \item Microsoft Certified: DP-900: Azure Data Fundamentals
-    \item Microsoft Certified: AZ-204: Azure Developer Associate
-    \item Microsoft Certified: AZ-900: Azure Fundamentals
-    \item Microsoft Certified: AZ-104: Azure Administrator Associate
-    \item Microsoft Certified: AZ-400: DevOps Engineer Expert
-    \item Academy Accreditation - Generative AI Fundamentals
-    \item AWS Security Fundamentals
-    \item Official (ISC)² Certified in Cybersecurity (CC)
-    \item RPA Developer Foundation
-\end{itemize}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% WORK EXPERIENCE SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Work Experience}
-
-\textbf{Software Engineer} \hfill May 2022 - Present\\
-\textbf{Tech Mahindra}, Bengaluru, India
-\begin{itemize}
-    \item Project \#1: AT \& T
-    \item Installing, configuring, maintaining, upgrading, and providing support for application environments.
-    \item Supporting multiple WebLogic Oracle 12c, IIS, Apache Tomcat, and MQ servers.
-    \item Deploying web-based apps, J2EE application archives (JAR, WAR, EAR, RAR), and Batch files.
-    \item SSL certificate installation on WebLogic and Apache web servers.
-    \item Upgrading and patching WebLogic and middleware components.
-    \item Debugging and resolving issues related to application configuration and technology.
-    \item Disaster recovery failover testing and business continuity strategies.
-    \item Creating and maintaining automation scripts.
-    \item Publishing and maintaining internal documentation.
-    \item Infrastructure support for Oracle utilities and security patch application.
-    \item Linux operational tasks and coordinating with L2/L3 team members.
-    \item Weekly or monthly OS patching and deployment for system security and stability.
-    \item Project \#2: DiGi Malaysia
-    \item Lead Unix system administration, scripting, and security efforts.
-    \item Technical guidance, automation scripts development, and compliance with security standards.
-    \item Facilitating knowledge sharing and enhancing system performance, reliability, and security.
+\item Deploy and configure Linux (CentOS, Red Hat, Ubuntu) and Windows Server environments supporting production and development workloads.
+\item Automate infrastructure provisioning with Terraform and support regular Linux and Windows patching for security and compliance.
+\item Coordinate SPN updates and certificate renewals with service, architecture and technology teams; maintain renewal schedules and implementation tracking.
+\item Secure application credentials and secrets using Azure Key Vault and Password Manager Pro.
+\item Provision and manage Azure resources including virtual machines, virtual networks and storage accounts; support Azure security monitoring and backup/recovery services.
+\item Develop Azure resource-management automation using Azure CLI, PowerShell and ARM templates; contribute to cost monitoring and technical documentation.
+\item Contribute to SPN secret-rotation automation, including expiry tracking, renewal workflows, secure Key Vault storage, notifications and non-production validation.
+\item Work on Docker golden-image pipelines for .NET 10 and Node.js workloads targeting Azure Container Registry through Azure DevOps.
+\item Support monitoring and alerting operations, including Uptrends notifications routed to Microsoft Teams.
 \end{itemize}
 
-\textbf{Senior Technical Engineer} \hfill Nov 2021 - Apr 2022\\
-\textbf{Quess Corp Limited}, Bengaluru, India
+\role{Tech Mahindra}{May 2022 -- Jul 2024}{Software Engineer | AT\&T and DiGi Malaysia | Bengaluru, India}
 \begin{itemize}
-    \item Project \#1: Huawei
-    \item Data Migration: Migration of Huawei data from third-party systems.
-    \item OCS/CBS Products: Worked with Huawei OCS/CBS products.
-    \item Product Catalog and Tariff Configuration.
-    \item NGBSS and BES Modules.
+\item Installed, configured, tuned and troubleshot Oracle WebLogic 12c/14c, IBM WebSphere 8.5.5, IBM MQ, JBoss, Apache, Tomcat and IIS.
+\item Deployed enterprise J2EE applications (JAR, WAR and EAR), managing middleware configurations, clusters, connection pools and upgrades.
+\item Automated application deployments and operational tasks using Bash, Shell, Jenkins, Ansible, Python and WLST.
+\item Configured LDAP, SSL, JMS queues and topics; monitored middleware using Nagios and investigated performance issues using logs, thread dumps and heap dumps.
+\item Performed Linux/Unix administration, OS patching, middleware upgrades, application troubleshooting and disaster-recovery support.
+\item Supported high availability, business continuity and release coordination with development and operations teams.
 \end{itemize}
 
-\textbf{DevOps Engineer} \hfill Jul 2020 - Oct 2021\\
-\textbf{OnMobile Global Limited}, Bengaluru, India
+\role{Quess Corp Limited}{Nov 2021 -- Apr 2022}{Senior Technical Engineer | Huawei project | Bengaluru, India}
 \begin{itemize}
-    \item Issue Identification and Resolution.
-    \item Software Scalability.
-    \item Version Control System.
-    \item User Feedback Monitoring.
-    \item Environment Setup Design.
-    \item Incident Management.
-    \item Technology Support.
-    \item Telecom Service Provisioning.
-    \item Platform Restarts.
-    \item NOVA Reports Generation.
-    \item Automatic Jobs and Cron Jobs.
-    \item Disk Space Management.
-    \item Networking Operations.
-\end{itemize}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% INTERNSHIP & TRAINING SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Internship \& Training}
-
-\textbf{Telecom Intern} \hfill {BSNL, Saharsa, Bihar, India}
-\begin{itemize}
-    \item Signaling Concepts.
-    \item Digital Transmission Systems.
-    \item Mobile Technologies (2G to 5G).
-    \item Broadband Technologies.
-    \item Industry Trends.
-    \item Certification: Received certification from BSNL-Saharsa.
+\item Supported Huawei OCS/CBS product operations and data migration from third-party and legacy systems.
+\item Worked on OCS migration activities, BSS product catalogue and tariff configuration, NGBSS, BES and UAT.
+\item Supported Linux/Unix security controls and developed ETL utilities and scripts for data migration and integration.
 \end{itemize}
 
-\textbf{Web Dev Intern} \hfill {Bals Technology, Chennai, Tamil Nadu, India}
+\role{OnMobile Global Limited}{Jul 2020 -- Oct 2021}{DevOps Engineer | Bengaluru, India}
 \begin{itemize}
-    \item C\# Language.
-    \item Relational Database Model.
-    \item Database Management.
-    \item Web Development with Asp.Net.
+\item Supported Linux/Unix production environments, incident resolution, monitoring and application availability using Zabbix and automation scripts.
+\item Used Git and Jenkins CI/CD pipelines to manage code changes and deployments; automated service activation/deactivation tasks with Ansible.
+\item Automated server recovery, NOVA report generation and FTP transfers, scheduled jobs, backups and routine maintenance using Bash and Cron.
+\item Monitored disk, network and telecom service health; supported Docker-based RBT workloads and Ansible patch automation.
 \end{itemize}
 
-\textbf{Network Intern} \hfill {Sans Bound Solutions Pvt Ltd, Chennai, Tamil Nadu, India}
+\section*{Selected Projects}
+\textbf{SPN Secret Rotation Automation | Azure Key Vault}
 \begin{itemize}
-    \item Network Performance Enhancement.
-    \item Network Equipment Configuration.
-    \item Infrastructure Management.
+\item Contributed to automated SPN secret renewal, expiry tracking, secure storage, notification and cleanup workflows; completed a non-production proof of concept for automated deletion.
 \end{itemize}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% PROJECTS SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Projects}
-
-\textbf{Online Newspaper Application (OLNP)}
+\textbf{Docker Golden Images | Azure DevOps and ACR}
 \begin{itemize}
-    \item Objective: Develop an Android-based application for sharing daily college-related news.
-    \item Abstract: Design and develop a dynamic mobile application for college students.
-    \item Functionalities: Users can see headlines, thumbnail images, detailed write-ups, images, audio, videos, and referral links.
-    \item Languages Used: C++, Java, HTML \& CSS.
-    \item Project URL: \href{https://apkfab.com/androidtestui/com.mgr.cse.olnp/apk}{https://apkfab.com/androidtestui/com.mgr.cse.olnp/apk}
+\item Worked on reusable .NET 10 and Node.js container images and Azure DevOps pipelines for publishing images to Azure Container Registry.
 \end{itemize}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% SKILLS SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Skills}
-
-\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
-Technical Skills & Linux/Unix Administration, Middleware Administration, WebLogic Administration, DevOps, Cloud Computing (AWS, GCP, Azure), Oracle Applications (E-Business Suite, PeopleSoft, WebLogic), Telecom Networks (BSS, OSS, RBT, CBS, TCP/IP, LAN, WAN, DNS, DHCP) \\
-Programming & JavaScript, HTML, CSS, Bash Scripting, Shell Scripting, Python \\
-Tools/Technologies & Apache, Nginx, WebLogic, WebSphere, Glassfish, JBoss, Apache Tomcat, Super PuTTY, WinSCP, VNC, TAPm, Thruk, Wireshark, Soap UI, Jira, ServiceNow \\
-Operating Systems & CentOS, Ubuntu, Windows, macOS \\
-Databases & SQLite3, MySQL, PostgreSQL, Oracle DB, IBM DB2 \\
-Applications & Word, PowerPoint, Excel, Google Collab, Power BI \\
-\end{tabular}
-\end{rSection}
-
-%----------------------------------------------------------------------------------------
-% AREA OF INTEREST SECTION
-%----------------------------------------------------------------------------------------
-
-\begin{rSection}{Area of Interest}
-
+\textbf{BharatAI | FastAPI and Ollama}
 \begin{itemize}
-    \item System Administration (Linux/Unix)
-    \item Middleware Administration (WebLogic, WebSphere)
-    \item Telecommunications (BSS, OSS, Network Protocols, RBT, OCS, CBS)
+\item Developing an AI assistant using FastAPI and Ollama, with chat, memory and export functionality.\\
+Repository: \href{https://github.com/amitkrjha1996/Description-BharatAI---AI-Assistant-powered-by-FastAPI-and-Ollama}{BharatAI source repository}.
 \end{itemize}
-\end{rSection}
 
+\section*{Education}
+\textbf{MBA, General Management and Studies} \hfill Nov 2023\\
+Jain (Deemed-to-be) University, Bengaluru\\
+\textbf{B.Tech., Computer Science and Engineering} \hfill Sep 2019\\
+Dr. M.G.R. Educational and Research Institute, Chennai
+
+\section*{Certifications}
+\textbf{Microsoft:} AZ-900 Azure Fundamentals; AI-900 Azure AI Fundamentals; DP-900 Azure Data Fundamentals; AZ-104 Azure Administrator; AZ-204 Azure Developer; AZ-400 DevOps Engineer Expert; PL-300 Power BI Data Analyst.\\
+\textbf{Other:} Claude Certified Architect -- Foundations (Anthropic); Generative AI Fundamentals; AWS Security Fundamentals; ISC2 Certified in Cybersecurity (CC); RPA Developer Foundation.
 \end{document}
