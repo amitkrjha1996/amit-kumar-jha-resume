@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -20,10 +20,24 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - name: Compile LaTeX resume
         uses: xu-cheng/latex-action@v3
         with:
           root_file: resume.tex
+      - name: Publish PDF to repository
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resume.pdf
+          if ! git diff --cached --quiet; then
+            git commit -m "Build updated resume PDF"
+            git push
+          else
+            echo "resume.pdf is already up to date."
+          fi
       - name: Upload PDF artifact
         uses: actions/upload-artifact@v4
         with:
