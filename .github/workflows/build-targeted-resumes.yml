@@ -1,0 +1,40 @@
+name: Build Targeted Resume PDFs
+
+on:
+  push:
+    paths:
+      - "resume-azure-devops.tex"
+      - "resume-middleware.tex"
+      - ".github/workflows/build-targeted-resumes.yml"
+  pull_request:
+    paths:
+      - "resume-azure-devops.tex"
+      - "resume-middleware.tex"
+      - ".github/workflows/build-targeted-resumes.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Compile Azure DevOps resume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume-azure-devops.tex
+      - name: Compile Middleware resume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume-middleware.tex
+      - name: Upload targeted resume PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: targeted-resume-pdfs
+          path: |
+            resume-azure-devops.pdf
+            resume-middleware.pdf
+          if-no-files-found: error
