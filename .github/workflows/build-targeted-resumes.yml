@@ -4,12 +4,14 @@ on:
   push:
     paths:
       - "resume-azure-devops.tex"
-      - "resume-middleware.tex"\n      - "resume-tieto-azure-devops.tex"
+      - "resume-middleware.tex"
+      - "resume-tieto-azure-devops.tex"
       - ".github/workflows/build-targeted-resumes.yml"
   pull_request:
     paths:
       - "resume-azure-devops.tex"
       - "resume-middleware.tex"
+      - "resume-tieto-azure-devops.tex"
       - ".github/workflows/build-targeted-resumes.yml"
   workflow_dispatch:
 
@@ -29,12 +31,17 @@ jobs:
       - name: Compile Middleware resume
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: resume-middleware.tex\n      - name: Compile Tieto-focused Azure DevOps resume\n        uses: xu-cheng/latex-action@v3\n        with:\n          root_file: resume-tieto-azure-devops.tex
+          root_file: resume-middleware.tex
+      - name: Compile Tieto-focused Azure DevOps resume
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume-tieto-azure-devops.tex
       - name: Upload targeted resume PDFs
         uses: actions/upload-artifact@v4
         with:
           name: targeted-resume-pdfs
           path: |
             resume-azure-devops.pdf
-            resume-middleware.pdf\n            resume-tieto-azure-devops.pdf
+            resume-middleware.pdf
+            resume-tieto-azure-devops.pdf
           if-no-files-found: error
