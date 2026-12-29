@@ -1,0 +1,105 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.56in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.12em,itemsep=1pt,topsep=2pt}
+\definecolor{accent}{HTML}{174A7E}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\newcommand{\role}[3]{\textbf{#1}\hfill\textit{#2}\\\textit{#3}\vspace{1pt}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Amit Kumar Jha}\\[3pt]
+{\normalsize Azure DevOps Engineer | Cloud Infrastructure | Automation}\\[4pt]
+Bengaluru, India \;|\; \href{mailto:amitkumarjha71@gmail.com}{amitkumarjha71@gmail.com} \;|\; +91-9740473139\\
+\href{https://www.linkedin.com/in/amitkumarjha-devops/}{LinkedIn} \;|\;
+\href{https://github.com/amitkrjha1996}{GitHub}
+\end{center}
+
+\section*{Professional Summary}
+Cloud and DevOps-focused Senior Software Engineer with hands-on experience supporting Microsoft Azure infrastructure, infrastructure automation, secrets lifecycle operations, container image pipelines and production systems. Work includes Terraform-based provisioning, Azure CLI and PowerShell automation, Azure Key Vault, service principal (SPN) secret rotation, Docker Golden Images for .NET and Node.js, Azure Container Registry and Azure DevOps pipeline activities. Brings a strong operations foundation across Linux/Unix, monitoring, incident response and enterprise middleware. Microsoft-certified across Azure administration, development and DevOps engineering.
+
+\section*{Core Technical Skills}
+\textbf{Azure Cloud:} Azure Virtual Machines, Virtual Networks, Storage, Azure Key Vault, Azure Container Registry, Azure Backup, Azure security and monitoring\\\\
+\textbf{DevOps \& CI/CD:} Azure DevOps, Azure Pipelines, Jenkins, Git, CI/CD, build and release automation, Docker, Kubernetes/AKS\\\\
+\textbf{Infrastructure as Code:} Terraform, ARM templates, Ansible\\\\
+\textbf{Automation \& Scripting:} PowerShell, Azure CLI, Bash, Shell, Python, WLST\\\\
+\textbf{Security \& Secrets:} SPN lifecycle management, secret rotation, expiry tracking, secure secret storage, SSL/TLS certificates, OpenSSL\\\\
+\textbf{Systems \& Observability:} Linux (RHEL, CentOS, Ubuntu), Unix, Windows Server, Prometheus, Grafana, Nagios, Zabbix, Uptrends\\\\
+\textbf{Middleware:} Oracle WebLogic 12c/14c, IBM WebSphere 8.5.5, IBM MQ, JBoss, Apache Tomcat, IIS, LDAP, JMS\\\\
+\textbf{IT Operations:} ServiceNow, Jira, Confluence, incident/change management, production support
+
+\section*{Professional Experience}
+\role{Accion Labs}{Oct 2024 -- Present}{Senior Software Engineer | Bengaluru, India}
+\begin{itemize}
+\item Support Microsoft Azure infrastructure and enterprise workloads, including virtual machines, virtual networks, storage, backup/recovery and security operations.
+\item Develop and maintain infrastructure automation using Terraform, Azure CLI, PowerShell and ARM templates; support provisioning, configuration and operational standardization.
+\item Contribute to Azure service principal (SPN) secret lifecycle automation, covering expiry tracking, renewal workflows, secure storage in Azure Key Vault, notifications and cleanup activities.
+\item Completed a non-production proof of concept for automated deletion of expired/unused SPN credentials; production rollout is dependent on environment and stakeholder readiness.
+\item Coordinate SPN key updates and certificate renewals with application, architecture and technology teams, maintaining renewal schedules and implementation tracking.
+\item Work on Docker Golden Images for .NET 10 and Node.js workloads, with Azure DevOps pipeline activities and publishing to Azure Container Registry.
+\item Research and evaluate container image security scanning tools and document security assessment comparisons for Golden Images.
+\item Integrate operational monitoring and Uptrends alert notifications with Microsoft Teams using Power Automate.
+\item Support Linux/Unix and Windows Server operations, patching, troubleshooting, monitoring, technical documentation and cost/security activities.
+\end{itemize}
+
+\role{Tech Mahindra}{May 2022 -- Jul 2024}{Software Engineer | AT\&T and DiGi Malaysia | Bengaluru, India}
+\begin{itemize}
+\item Administered and troubleshot enterprise middleware including Oracle WebLogic 12c/14c, IBM WebSphere 8.5.5, IBM MQ, JBoss, Apache, Tomcat and IIS.
+\item Deployed J2EE applications (JAR, WAR and EAR) and managed middleware configurations, clusters, connection pools, upgrades and operational changes.
+\item Automated application deployments and recurring operational tasks using Bash, Shell, Jenkins, Ansible, Python and WLST.
+\item Configured LDAP, SSL and JMS queues/topics; monitored services and investigated performance issues using logs, thread dumps and heap dumps.
+\item Performed Linux/Unix administration, OS patching, middleware upgrades, incident troubleshooting and disaster-recovery support.
+\item Supported high availability, business continuity and release coordination with development and operations teams.
+\end{itemize}
+
+\role{Quess Corp Limited}{Nov 2021 -- Apr 2022}{Senior Technical Engineer | Huawei project | Bengaluru, India}
+\begin{itemize}
+\item Supported Huawei OCS/CBS product operations and migration of data from third-party and legacy systems.
+\item Worked on OCS migration, BSS product catalogue and tariff configuration, NGBSS, BES and user acceptance testing.
+\item Supported Linux/Unix security controls and developed ETL utilities and scripts for data migration and integration.
+\end{itemize}
+
+\role{OnMobile Global Limited}{Jul 2020 -- Oct 2021}{DevOps Engineer | Bengaluru, India}
+\begin{itemize}
+\item Supported Linux/Unix production environments, incident resolution, monitoring and application availability using Zabbix and automation scripts.
+\item Used Git and Jenkins CI/CD pipelines for code changes and deployments; automated service activation/deactivation tasks with Ansible.
+\item Automated server recovery, report generation, FTP transfers, scheduled jobs, backups and routine maintenance using Bash and Cron.
+\item Monitored disk, network and telecom service health; supported Docker-based RBT workloads and Ansible patch automation.
+\end{itemize}
+
+\section*{Selected Cloud \& Automation Projects}
+\textbf{SPN Secret Rotation Automation | Azure Key Vault}
+\begin{itemize}
+\item Contributed to SPN expiry monitoring, secret renewal, secure Key Vault storage, notifications and cleanup automation; validated automated deletion through a non-production proof of concept.
+\end{itemize}
+\textbf{Docker Golden Images | Azure DevOps and ACR}
+\begin{itemize}
+\item Worked on reusable .NET 10 and Node.js container images and Azure DevOps pipeline activities for publishing images to Azure Container Registry; evaluated image vulnerability scanning options.
+\end{itemize}
+\textbf{Terraform Azure Infrastructure}
+\begin{itemize}
+\item Built and maintained an Azure landing-zone / infrastructure-as-code project using Terraform, with reusable infrastructure configuration and security-conscious network design.
+\end{itemize}
+\textbf{BharatAI | FastAPI and Ollama}
+\begin{itemize}
+\item Developing an AI assistant using FastAPI and Ollama, with chat, memory and export functionality. Repository: \href{https://github.com/amitkrjha1996/Description-BharatAI---AI-Assistant-powered-by-FastAPI-and-Ollama}{BharatAI source repository}.
+\end{itemize}
+
+\section*{Education}
+\textbf{MBA, General Management and Studies} \hfill Nov 2023\\
+Jain (Deemed-to-be) University, Bengaluru\\
+\textbf{B.Tech., Computer Science and Engineering} \hfill Sep 2019\\
+Dr. M.G.R. Educational and Research Institute, Chennai
+
+\section*{Certifications}
+\textbf{Microsoft:} AZ-900 Azure Fundamentals; AZ-104 Azure Administrator; AZ-204 Azure Developer; AZ-400 DevOps Engineer Expert; AI-900 Azure AI Fundamentals; DP-900 Azure Data Fundamentals; PL-300 Power BI Data Analyst.\\
+\textbf{Other:} Claude Certified Architect -- Foundations (Anthropic); Generative AI Fundamentals; AWS Security Fundamentals; ISC2 Certified in Cybersecurity (CC); RPA Developer Foundation.
+\end{document}
